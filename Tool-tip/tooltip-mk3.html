@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tooltip</title>
+    <link rel="icon" href="../favicon.ico" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      main {
+        padding: 2rem;
+      }
+
+      .tooltip-wrapper {
+        position: relative;
+        display: inline-block;
+      }
+
+      .tooltip-wrapper__content {
+        display: inline-block;
+      }
+
+      .tooltip-wrapper__popup {
+        display: none;
+        position: absolute;
+        left: 20px;
+        background-color: gainsboro;
+        border: 1px solid #000;
+        padding: 0.5em;
+        z-index: 100;
+      }
+
+      .tooltip-wrapper.--top > .tooltip-wrapper__popup {
+        top: 0;
+        transform: translateY(-100%);
+      }
+
+      .tooltip-wrapper.--bottom > .tooltip-wrapper__popup {
+        bottom: 4px;
+        transform: translateY(100%);
+      }
+
+      textarea {
+        background-color: transparent;
+      }
+
+      .tooltip-wrapper:hover,
+      .tooltip-wrapper:focus {
+        background-color: beige;
+      }
+
+      .tooltip-wrapper:hover > .tooltip-wrapper__popup,
+      .tooltip-wrapper.--focus > .tooltip-wrapper__popup {
+        display: block;
+        animation: tooltip-wrapper__fade-out 1.5s;
+        animation-timing-function: cubic-bezier(1, 0, 1, 0.5);
+        animation-fill-mode: forwards;
+      }
+
+      @keyframes tooltip-wrapper__fade-out {
+        from {
+          opacity: 0;
+        }
+
+        to {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <span class="tooltip-wrapper --bottom">
+        <slot>
+          <textarea name="" id="" cols="30" rows="10"></textarea>
+        </slot>
+        <span class="tooltip-wrapper__popup">Hi</span>
+      </span>
+      <hr />
+      <span class="tooltip-wrapper --top">
+        <slot>
+          <textarea name="" id="" cols="30" rows="10"></textarea>
+        </slot>
+        <span class="tooltip-wrapper__popup --action">Hi</span>
+      </span>
+    </main>
+
+    <script>
+      function focusChanged(element, action) {
+        element.closest('.tooltip-wrapper').classList[action]('--focus');
+      }
+      document
+        .querySelectorAll('.tooltip-wrapper > slot > *')
+        .forEach((domElement) => {
+          domElement.addEventListener('focus', (evt) =>
+            focusChanged(evt.target, 'add'),
+          );
+          domElement.addEventListener('blur', (evt) =>
+            focusChanged(evt.target, 'remove'),
+          );
+        });
+    </script>
+  </body>
+</html>

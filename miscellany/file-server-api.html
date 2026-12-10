@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../favicon.ico" />
+    <title>File Server API</title>
+    <style>
+      main {
+        zoom: 2;
+      }
+      textarea {
+        border: 1px solid grey;
+        padding: 0.5ch;
+        width: 60ch;
+        height: 30ch;
+        overflow: auto;
+        font-family: 'Courier New', Courier, monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>File Server API</h1>
+    <main>
+      <div>
+        <button id="$btnClear" type="button">Clear Text</button>
+        <button id="$btnOpen" type="button">Open File</button>
+        <button id="$btnSaveAs" type="button">Save As</button>
+        <button id="$btnSave" type="button">Save File</button>
+      </div>
+      <hr />
+      <textarea id="$txaField"></textarea>
+      <br />
+      <a href="https://developer.mozilla.org/en-US/docs/Web/API/File_System_API"
+        >Source info.</a
+      >
+    </main>
+
+    <script type="module">
+      import { openFile, saveFile, saveAs } from './file-server-api.js';
+
+      $btnOpen.addEventListener('click', async () => {
+        try {
+          const data = await openFile();
+          $txaField.value = data;
+        } catch (err) {
+          $txaField.value = err;
+        }
+      });
+
+      $btnSave.addEventListener('click', () => saveFile($txaField.value));
+
+      $btnSaveAs.addEventListener('click', () => saveAs($txaField.value));
+
+      $btnClear.addEventListener('click', () => {
+        $txaField.value = '';
+      });
+    </script>
+  </body>
+</html>

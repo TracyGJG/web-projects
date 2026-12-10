@@ -1,0 +1,6 @@
+@mixin body-mixin($bc, $tc) {
+	body {
+		background-color: $bc;
+		color: $tc;
+	}
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../favicon.ico" />
+    <title>Tooltips</title>
+    <style>
+      section {
+        width: 34ch;
+        margin: 0.5em;
+        display: inline-block;
+        border: 1px solid #777;
+        background-color: #eee;
+      }
+
+      section > a {
+        width: 100%;
+        height: 80px;
+      }
+
+      section > div {
+        margin: 0 0.25em;
+        height: 10ch;
+        overflow: auto;
+        border: 1px solid #777;
+        background-color: #fff;
+        display: inline-block;
+        padding: 0.25em;
+      }
+
+      .logo {
+        width: 80px;
+        height: 80px;
+        background-image: url('../logos.png');
+        overflow: hidden;
+        display: inline-block;
+        vertical-align: middle;
+        margin: 0.5em;
+        border: 4px ridge;
+      }
+
+      .--tt {
+        background-position-x: 400px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Tooltip Experiments</h1>
+
+    <section>
+      <a href="tooltip-mk1.html">
+        <div class="logo --tt"></div>
+        Tool-tip mk1
+      </a>
+      <div>
+        First in a series of experiments in to how CSS could be utilised to
+        effect a more controllable tooltip.
+      </div>
+    </section>
+    <section>
+      <a href="tooltip-mk2.html">
+        <div class="logo --tt"></div>
+        Tool-tip mk2
+      </a>
+      <div>
+        A revision of the Mk1 that uses automation to delay presentation rather
+        than effecting hiding of the tooltip.
+      </div>
+    </section>
+    <section>
+      <a href="tooltip-mk3.html">
+        <div class="logo --tt"></div>
+        Tool-tip mk3
+      </a>
+      <div>
+        Further development of the Mk2 that implements presentation and hiding
+        of the tooltip on the subject element gaining/losing focus.
+      </div>
+    </section>
+  </body>
+</html>

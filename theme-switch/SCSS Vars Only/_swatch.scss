@@ -1,0 +1,103 @@
+@mixin swatch-mixin(
+	$bd,
+	$bc,
+	$tc,
+	$p1,
+	$p2,
+	$sr,
+	$sa,
+	$sy,
+	$sg,
+	$t1,
+	$t2,
+	$t3,
+	$t4,
+	$t5,
+	$t6
+) {
+	.swatch {
+		width: 200px;
+		display: inline-block;
+		margin: 20px;
+		border: 2px solid $bd;
+
+		&-block {
+			width: 100%;
+			height: 80px;
+			border: 1px solid $bd;
+		}
+
+		&-panel {
+			width: 100%;
+			display: block;
+			text-align: center;
+			background-color: $bc;
+			color: $tc;
+			border: 1px solid $bd;
+			padding: 0.25rem;
+		}
+
+		&-primary-1 {
+			& > .swatch-block {
+				background-color: $p1;
+			}
+		}
+		&-primary-2 {
+			& > .swatch-block {
+				background-color: $p2;
+			}
+		}
+
+		&-secondary-red {
+			& > .swatch-block {
+				background-color: $sr;
+			}
+		}
+		&-secondary-amber {
+			& > .swatch-block {
+				background-color: $sa;
+			}
+		}
+		&-secondary-yellow {
+			& > .swatch-block {
+				background-color: $sy;
+			}
+		}
+		&-secondary-green {
+			& > .swatch-block {
+				background-color: $sg;
+			}
+		}
+
+		&-tertiary-1 {
+			& > .swatch-block {
+				background-color: $t1;
+			}
+		}
+		&-tertiary-2 {
+			& > .swatch-block {
+				background-color: $t2;
+			}
+		}
+		&-tertiary-3 {
+			& > .swatch-block {
+				background-color: $t3;
+			}
+		}
+		&-tertiary-4 {
+			& > .swatch-block {
+				background-color: $t4;
+			}
+		}
+		&-tertiary-5 {
+			& > .swatch-block {
+				background-color: $t5;
+			}
+		}
+		&-tertiary-6 {
+			& > .swatch-block {
+				background-color: $t6;
+			}
+		}
+	}
+}

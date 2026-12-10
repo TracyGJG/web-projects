@@ -1,0 +1,179 @@
+:root {
+  color-scheme: light dark;
+  --light-primary-1: #005beb;
+  --light-primary-2: #003891;
+  --light-secondary-red: #d50000;
+  --light-secondary-amber: #f57f17;
+  --light-secondary-yellow: #ffd600;
+  --light-secondary-green: #57be1f;
+  --light-tertiary-1: #ffffff;
+  --light-tertiary-2: #f0f0f0;
+  --light-tertiary-3: #d5d7e0;
+  --light-tertiary-4: #818899;
+  --light-tertiary-5: #3a4159;
+  --light-tertiary-6: #000a1a;
+  --dark-primary-1: #20b0d4;
+  --dark-primary-2: #21d3ff;
+  --dark-secondary-red: #ff0000;
+  --dark-secondary-amber: #ff9900;
+  --dark-secondary-yellow: #ffff00;
+  --dark-secondary-green: #00ff00;
+  --dark-tertiary-1: #071a20;
+  --dark-tertiary-2: #132126;
+  --dark-tertiary-3: #1f2c33;
+  --dark-tertiary-4: #4a5c66;
+  --dark-tertiary-5: #829199;
+  --dark-tertiary-6: #fafdff;
+}
+
+.-light-theme {
+  --primary-1: var(--light-primary-1);
+  --primary-2: var(--light-primary-2);
+  --secondary-red: var(--light-secondary-red);
+  --secondary-amber: var(--light-secondary-amber);
+  --secondary-yellow: var(--light-secondary-yellow);
+  --secondary-green: var(--light-secondary-green);
+  --tertiary-1: var(--light-tertiary-1);
+  --tertiary-2: var(--light-tertiary-2);
+  --tertiary-3: var(--light-tertiary-3);
+  --tertiary-4: var(--light-tertiary-4);
+  --tertiary-5: var(--light-tertiary-5);
+  --tertiary-6: var(--light-tertiary-6);
+}
+
+.-light-theme .-colour-theme::after {
+  content: 'Light Theme';
+}
+
+.-dark-theme {
+  --primary-1: var(--dark-primary-1);
+  --primary-2: var(--dark-primary-2);
+  --secondary-red: var(--dark-secondary-red);
+  --secondary-amber: var(--dark-secondary-amber);
+  --secondary-yellow: var(--dark-secondary-yellow);
+  --secondary-green: var(--dark-secondary-green);
+  --tertiary-1: var(--dark-tertiary-1);
+  --tertiary-2: var(--dark-tertiary-2);
+  --tertiary-3: var(--dark-tertiary-3);
+  --tertiary-4: var(--dark-tertiary-4);
+  --tertiary-5: var(--dark-tertiary-5);
+  --tertiary-6: var(--dark-tertiary-6);
+}
+
+.-dark-theme .-colour-theme::after {
+  content: 'Dark Theme';
+}
+
+@media (prefers-color-scheme: light) {
+  .-system-theme {
+    --primary-1: var(--light-primary-1);
+    --primary-2: var(--light-primary-2);
+    --secondary-red: var(--light-secondary-red);
+    --secondary-amber: var(--light-secondary-amber);
+    --secondary-yellow: var(--light-secondary-yellow);
+    --secondary-green: var(--light-secondary-green);
+    --tertiary-1: var(--light-tertiary-1);
+    --tertiary-2: var(--light-tertiary-2);
+    --tertiary-3: var(--light-tertiary-3);
+    --tertiary-4: var(--light-tertiary-4);
+    --tertiary-5: var(--light-tertiary-5);
+    --tertiary-6: var(--light-tertiary-6);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .-system-theme {
+    --primary-1: var(--dark-primary-1);
+    --primary-2: var(--dark-primary-2);
+    --secondary-red: var(--dark-secondary-red);
+    --secondary-amber: var(--dark-secondary-amber);
+    --secondary-yellow: var(--dark-secondary-yellow);
+    --secondary-green: var(--dark-secondary-green);
+    --tertiary-1: var(--dark-tertiary-1);
+    --tertiary-2: var(--dark-tertiary-2);
+    --tertiary-3: var(--dark-tertiary-3);
+    --tertiary-4: var(--dark-tertiary-4);
+    --tertiary-5: var(--dark-tertiary-5);
+    --tertiary-6: var(--dark-tertiary-6);
+  }
+}
+
+.-system-theme .-colour-theme::after {
+  content: 'System Theme';
+}
+
+body {
+  background-color: var(--tertiary-1);
+  color: var(--tertiary-6);
+}
+
+.swatch {
+  width: 200px;
+  display: inline-block;
+  margin: 20px;
+  border: 2px solid var(--tertiary-6);
+}
+
+.swatch-block {
+  width: 100%;
+  height: 80px;
+  border: 1px solid var(--tertiary-6);
+}
+
+.swatch-panel {
+  width: 100%;
+  display: block;
+  text-align: center;
+  background-color: var(--tertiary-6);
+  color: var(--tertiary-1);
+  padding: 0.25rem;
+  border: 1px solid var(--tertiary-6);
+}
+
+.swatch-primary-1 > .swatch-block {
+  background-color: var(--primary-1);
+}
+
+.swatch-primary-2 > .swatch-block {
+  background-color: var(--primary-2);
+}
+
+.swatch-secondary-red > .swatch-block {
+  background-color: var(--secondary-red);
+}
+
+.swatch-secondary-amber > .swatch-block {
+  background-color: var(--secondary-amber);
+}
+
+.swatch-secondary-yellow > .swatch-block {
+  background-color: var(--secondary-yellow);
+}
+
+.swatch-secondary-green > .swatch-block {
+  background-color: var(--secondary-green);
+}
+
+.swatch-tertiary-1 > .swatch-block {
+  background-color: var(--tertiary-1);
+}
+
+.swatch-tertiary-2 > .swatch-block {
+  background-color: var(--tertiary-2);
+}
+
+.swatch-tertiary-3 > .swatch-block {
+  background-color: var(--tertiary-3);
+}
+
+.swatch-tertiary-4 > .swatch-block {
+  background-color: var(--tertiary-4);
+}
+
+.swatch-tertiary-5 > .swatch-block {
+  background-color: var(--tertiary-5);
+}
+
+.swatch-tertiary-6 > .swatch-block {
+  background-color: var(--tertiary-6);
+}

@@ -1,0 +1,159 @@
+.-light-theme .-colour-theme::after {
+  content: 'Light Theme';
+}
+
+.-light-theme body {
+  background-color: #ffffff;
+  color: #000a1a;
+}
+
+.-light-theme .swatch {
+  width: 200px;
+  display: inline-block;
+  margin: 20px;
+  border: 2px solid #000a1a;
+}
+
+.-light-theme .swatch-block {
+  width: 100%;
+  height: 80px;
+  border: 1px solid #000a1a;
+}
+
+.-light-theme .swatch-panel {
+  width: 100%;
+  display: block;
+  text-align: center;
+  background-color: #ffffff;
+  color: #000a1a;
+  border: 1px solid #000a1a;
+  padding: 0.25rem;
+}
+
+.-light-theme .swatch-primary-1 > .swatch-block {
+  background-color: #005beb;
+}
+
+.-light-theme .swatch-primary-2 > .swatch-block {
+  background-color: #003891;
+}
+
+.-light-theme .swatch-secondary-red > .swatch-block {
+  background-color: #d50000;
+}
+
+.-light-theme .swatch-secondary-amber > .swatch-block {
+  background-color: #f57f17;
+}
+
+.-light-theme .swatch-secondary-yellow > .swatch-block {
+  background-color: #ffd600;
+}
+
+.-light-theme .swatch-secondary-green > .swatch-block {
+  background-color: #57be1f;
+}
+
+.-light-theme .swatch-tertiary-1 > .swatch-block {
+  background-color: #ffffff;
+}
+
+.-light-theme .swatch-tertiary-2 > .swatch-block {
+  background-color: #f0f0f0;
+}
+
+.-light-theme .swatch-tertiary-3 > .swatch-block {
+  background-color: #d5d7e0;
+}
+
+.-light-theme .swatch-tertiary-4 > .swatch-block {
+  background-color: #818899;
+}
+
+.-light-theme .swatch-tertiary-5 > .swatch-block {
+  background-color: #3a4159;
+}
+
+.-light-theme .swatch-tertiary-6 > .swatch-block {
+  background-color: #000a1a;
+}
+
+.-dark-theme .-colour-theme::after {
+  content: 'Dark Theme';
+}
+
+.-dark-theme body {
+  background-color: #071a20;
+  color: #fafdff;
+}
+
+.-dark-theme .swatch {
+  width: 200px;
+  display: inline-block;
+  margin: 20px;
+  border: 2px solid #fafdff;
+}
+
+.-dark-theme .swatch-block {
+  width: 100%;
+  height: 80px;
+  border: 1px solid #fafdff;
+}
+
+.-dark-theme .swatch-panel {
+  width: 100%;
+  display: block;
+  text-align: center;
+  background-color: #071a20;
+  color: #fafdff;
+  border: 1px solid #fafdff;
+  padding: 0.25rem;
+}
+
+.-dark-theme .swatch-primary-1 > .swatch-block {
+  background-color: #20b0d4;
+}
+
+.-dark-theme .swatch-primary-2 > .swatch-block {
+  background-color: #21d3ff;
+}
+
+.-dark-theme .swatch-secondary-red > .swatch-block {
+  background-color: #ff0000;
+}
+
+.-dark-theme .swatch-secondary-amber > .swatch-block {
+  background-color: #ff9900;
+}
+
+.-dark-theme .swatch-secondary-yellow > .swatch-block {
+  background-color: #ffff00;
+}
+
+.-dark-theme .swatch-secondary-green > .swatch-block {
+  background-color: #00ff00;
+}
+
+.-dark-theme .swatch-tertiary-1 > .swatch-block {
+  background-color: #071a20;
+}
+
+.-dark-theme .swatch-tertiary-2 > .swatch-block {
+  background-color: #132126;
+}
+
+.-dark-theme .swatch-tertiary-3 > .swatch-block {
+  background-color: #1f2c33;
+}
+
+.-dark-theme .swatch-tertiary-4 > .swatch-block {
+  background-color: #4a5c66;
+}
+
+.-dark-theme .swatch-tertiary-5 > .swatch-block {
+  background-color: #829199;
+}
+
+.-dark-theme .swatch-tertiary-6 > .swatch-block {
+  background-color: #fafdff;
+}

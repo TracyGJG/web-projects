@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Gallery</title>
+    <link rel="icon" href="../favicon.ico" />
+    <style>
+      body {
+        display: grid;
+        grid-template-rows: 4em 4em auto;
+        min-height: calc(100vh - 1em);
+      }
+      iframe {
+        width: 48em;
+        height: 36em;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Photo Gallery experiments</h1>
+    <ul>
+      <li><a href="./popup-dialog.html" target="$ifrm">Photo Dialog</a></li>
+      <li><a href="./popup-div.html" target="$ifrm">Photo pop-up</a></li>
+    </ul>
+    <iframe name="$ifrm" src="" frameborder="1"></iframe>
+  </body>
+</html>

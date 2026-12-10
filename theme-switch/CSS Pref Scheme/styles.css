@@ -1,0 +1,226 @@
+html {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: inherit;
+  box-sizing: inherit;
+}
+
+button {
+  padding-inline: 2em;
+}
+
+h1 {
+  cursor: pointer;
+}
+
+.swatch-panel::before,
+.swatch-panel::after {
+  width: 100%;
+  display: inline-block;
+}
+
+.swatch-panel::after {
+  font-weight: bold;
+}
+
+.-light-theme {
+  .swatch-primary-1 {
+    & .swatch-panel::before {
+      content: '#005BEB';
+    }
+    & .swatch-panel::after {
+      content: 'Evo Blue';
+    }
+  }
+  .swatch-primary-2 {
+    & .swatch-panel::before {
+      content: '#003891';
+    }
+    & .swatch-panel::after {
+      content: 'Smalt';
+    }
+  }
+  .swatch-secondary-red {
+    & .swatch-panel::before {
+      content: '#D50000';
+    }
+    & .swatch-panel::after {
+      content: 'Red';
+    }
+  }
+  .swatch-secondary-amber {
+    & .swatch-panel::before {
+      content: '#F57F17';
+    }
+    & .swatch-panel::after {
+      content: 'Amber';
+    }
+  }
+  .swatch-secondary-yellow {
+    & .swatch-panel::before {
+      content: '#FFD600';
+    }
+    & .swatch-panel::after {
+      content: 'Yellow';
+    }
+  }
+  .swatch-secondary-green {
+    & .swatch-panel::before {
+      content: '#57BE1F';
+    }
+    & .swatch-panel::after {
+      content: 'Green';
+    }
+  }
+  .swatch-tertiary-1 {
+    & .swatch-panel::before {
+      content: '#FFFFFF';
+    }
+    & .swatch-panel::after {
+      content: 'White';
+    }
+  }
+  .swatch-tertiary-2 {
+    & .swatch-panel::before {
+      content: '#F0F0F0';
+    }
+    & .swatch-panel::after {
+      content: 'Gallery';
+    }
+  }
+  .swatch-tertiary-3 {
+    & .swatch-panel::before {
+      content: '#D5D7E0';
+    }
+    & .swatch-panel::after {
+      content: 'Link';
+    }
+  }
+  .swatch-tertiary-4 {
+    & .swatch-panel::before {
+      content: '#818899';
+    }
+    & .swatch-panel::after {
+      content: 'Regent Gray';
+    }
+  }
+  .swatch-tertiary-5 {
+    & .swatch-panel::before {
+      content: '#3A4159';
+    }
+    & .swatch-panel::after {
+      content: 'Oxford Blue';
+    }
+  }
+  .swatch-tertiary-6 {
+    & .swatch-panel::before {
+      content: '#00A1A';
+    }
+    & .swatch-panel::after {
+      content: 'Blue Charcoal';
+    }
+  }
+}
+.-dark-theme {
+  .swatch-primary-1 {
+    & .swatch-panel::before {
+      content: '#20B0D4';
+    }
+    & .swatch-panel::after {
+      content: 'Evo Aqua';
+    }
+  }
+  .swatch-primary-2 {
+    & .swatch-panel::before {
+      content: '#21D3FF';
+    }
+    & .swatch-panel::after {
+      content: 'Cyan';
+    }
+  }
+  .swatch-secondary-red {
+    & .swatch-panel::before {
+      content: '#FF0000';
+    }
+    & .swatch-panel::after {
+      content: 'Red';
+    }
+  }
+  .swatch-secondary-amber {
+    & .swatch-panel::before {
+      content: '#FF9900';
+    }
+    & .swatch-panel::after {
+      content: 'Amber';
+    }
+  }
+  .swatch-secondary-yellow {
+    & .swatch-panel::before {
+      content: '#FFFF00';
+    }
+    & .swatch-panel::after {
+      content: 'Yellow';
+    }
+  }
+  .swatch-secondary-green {
+    & .swatch-panel::before {
+      content: '#00FF00';
+    }
+    & .swatch-panel::after {
+      content: 'Green';
+    }
+  }
+  .swatch-tertiary-1 {
+    & .swatch-panel::before {
+      content: '#071A20';
+    }
+    & .swatch-panel::after {
+      content: 'Firefly';
+    }
+  }
+  .swatch-tertiary-2 {
+    & .swatch-panel::before {
+      content: '#132126';
+    }
+    & .swatch-panel::after {
+      content: 'Aztec';
+    }
+  }
+  .swatch-tertiary-3 {
+    & .swatch-panel::before {
+      content: '#1F2C33';
+    }
+    & .swatch-panel::after {
+      content: 'Black Pearl';
+    }
+  }
+  .swatch-tertiary-4 {
+    & .swatch-panel::before {
+      content: '#4A5C66';
+    }
+    & .swatch-panel::after {
+      content: 'River Bed';
+    }
+  }
+  .swatch-tertiary-5 {
+    & .swatch-panel::before {
+      content: '#829199';
+    }
+    & .swatch-panel::after {
+      content: 'Slate Gray';
+    }
+  }
+  .swatch-tertiary-6 {
+    & .swatch-panel::before {
+      content: '#FAFDFF';
+    }
+    & .swatch-panel::after {
+      content: 'Alice Blue';
+    }
+  }
+}

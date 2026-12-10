@@ -1,0 +1,38 @@
+.dropzone {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: gainsboro;
+}
+
+[draggable] {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  width: 100px;
+  height: 100px;
+  background-color: brown;
+  cursor: pointer;
+}
+
+.--selected {
+  background-color: blue;
+}
+
+.popup {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  cursor: pointer;
+  display: none;
+}
+
+.--show {
+  display: block;
+}

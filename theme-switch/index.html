@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Switching</title>
+    <link rel="icon" href="../favicon.ico" />
+</head>
+
+<body>
+    <header>
+        <h1>Theme Switching approaches</h1>
+        <h2>Background</h2>
+        <p>We need a mechanism that uses a CSS class, at the top of the HTML document (body or html element), to switch
+            between two (or more) themes. An example being able to switch between Light and Dark themes.</p>
+        <p>Each theme selects a subset of the entire colour palette of the project and map them to theme-generic names.</p>
+        <p>Graphical components use the theme-generic colours to define how elements of the component are coloured.</p>
+    </header>
+
+    <hr>
+
+    <article>
+        <h2>CSS Custom Properties <a href="CSS%20Cust%20Props/">[Link]</a></h2>
+        <p>Although SCSS is the development technology used, this is a CSS-only solution, it uses Custom Properties for the
+            palette and both themes. Each component is defined in its own file with references to the custom properties.</p>
+        <p>Pros</p>
+        <ol>
+            <li>All the files are simple and clean.</li>
+            <li>All SCSS partials are referenced by a single master file.</li>
+            <li>Single-technology solution (almost.)</li>
+            <li>The applied colour names can be mapped directly to the Design Language.</li>
+        </ol>
+        <p>Cons</p>
+        <ol>
+            <li>The client-side has visibility of the definitions of all the colours of the entire palette as well as the
+                selected theme.</li>
+            <li>CSS Custom Properties are not widely use elsewhere in the application.</li>
+        </ol>
+    </article>
+
+    <hr>
+
+    <article>
+        <h2>Combined CSS-SCSS solution <a href="SCSS%20CSS%20Mix/">[Link]</a></h2>
+        <p>This approach uses SCSS variables to define the palette, with colours mapped to theme-agnostic names using CSS
+            custom properties.</p>
+        <p>Pros</p>
+        <ol>
+            <li>All the files are simple and clean.</li>
+            <li>All SCSS partials are referenced by a single master file.</li>
+            <li>Only the colour definitions for the selected theme are exposed on the client-side.</li>
+            <li>Smallest generated CSS file because component colours are defined at render time based on the current theme.
+            </li>
+            <li>The applied colour names can be mapped directly to the Design Language.</li>
+        </ol>
+        <p>Cons
+            <ol>
+                <li>Mixed technology approach.</li>
+                <li>CSS Custom Properties are not widely use elsewhere in the application.</li>
+            </ol>
+        </p>
+    </article>
+
+    <hr>
+
+    <article>
+        <h2>SCSS Variables Only <a href="SCSS%20Vars%20Only/">[Link]</a></h2>
+        <p>A SCSS-only approach can be achieved but it is slightly more complicated than the previous two.</p>
+        <p>The palette is defined in SCSS as with the previous approach. The theme files reference the palette to map the
+            colours to
+            theme-agnostic names, using SCSS variables. Graphical components have to be wrapped as a SCSS mixin. This
+            enables parameters to define variables for each of the colours used by the component. The parameters are
+            propulated with theme-specific arguments (colours.)</p>
+        <p>The top-level SCSS file references each graphical component (at the top of the file) and refines each theme that
+            imports its own theme colour scheme (file.) Each theme uses the SCSS include call to access the theme colour
+            scheme held in a mixin.</p>
+        <p>Pros</p>
+        <ol>
+            <li>Single-technology solution.</li>
+        </ol>
+        <p>Cons</p>
+        <ol>
+            <li>This appoarch is the most complicated of the three with some duplication of code in the master SCSS file.
+            </li>
+            <li>File references require three tiers of partials: Palette, Themes and Component definitions, as well as the
+                application of Theme and Component styles.</li>
+            <li>Largest generated CSS file as it contains definitions for all components in all themes.</li>
+            <li>No colour definitions are exposed on the client-side, therefor losing reference to the colour name, and
+                disconnection from the Design Language.</li>
+        </ol>
+    </article>
+
+    <hr>
+
+    <article>
+        <h2>CSS Prefered Scheme <a href="CSS%20Pref%20Scheme/">[Link]</a></h2>
+    </article>
+</body>
+</html>

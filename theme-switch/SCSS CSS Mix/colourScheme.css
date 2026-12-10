@@ -1,0 +1,113 @@
+.-light-theme {
+  --primary-1: #005beb;
+  --primary-2: #003891;
+  --secondary-red: #d50000;
+  --secondary-amber: #f57f17;
+  --secondary-yellow: #ffd600;
+  --secondary-green: #57be1f;
+  --tertiary-1: #ffffff;
+  --tertiary-2: #f0f0f0;
+  --tertiary-3: #d5d7e0;
+  --tertiary-4: #818899;
+  --tertiary-5: #3a4159;
+  --tertiary-6: #000a1a;
+}
+
+.-light-theme .-colour-theme::after {
+  content: 'Light Theme';
+}
+
+.-dark-theme {
+  --primary-1: #20b0d4;
+  --primary-2: #21d3ff;
+  --secondary-red: #ff0000;
+  --secondary-amber: #ff9900;
+  --secondary-yellow: #ffff00;
+  --secondary-green: #00ff00;
+  --tertiary-1: #071a20;
+  --tertiary-2: #132126;
+  --tertiary-3: #1f2c33;
+  --tertiary-4: #4a5c66;
+  --tertiary-5: #829199;
+  --tertiary-6: #fafdff;
+}
+
+.-dark-theme .-colour-theme::after {
+  content: 'Dark Theme';
+}
+
+body {
+  background-color: var(--tertiary-1);
+  color: var(--tertiary-6);
+}
+
+.swatch {
+  width: 200px;
+  display: inline-block;
+  margin: 20px;
+  border: 2px solid var(--tertiary-6);
+}
+
+.swatch-block {
+  width: 100%;
+  height: 80px;
+  border: 1px solid var(--tertiary-6);
+}
+
+.swatch-panel {
+  width: 100%;
+  display: block;
+  text-align: center;
+  background-color: var(--tertiary-6);
+  color: var(--tertiary-1);
+  border: 1px solid var(--tertiary-6);
+  padding: 0.25rem;
+}
+
+.swatch-primary-1 > .swatch-block {
+  background-color: var(--primary-1);
+}
+
+.swatch-primary-2 > .swatch-block {
+  background-color: var(--primary-2);
+}
+
+.swatch-secondary-red > .swatch-block {
+  background-color: var(--secondary-red);
+}
+
+.swatch-secondary-amber > .swatch-block {
+  background-color: var(--secondary-amber);
+}
+
+.swatch-secondary-yellow > .swatch-block {
+  background-color: var(--secondary-yellow);
+}
+
+.swatch-secondary-green > .swatch-block {
+  background-color: var(--secondary-green);
+}
+
+.swatch-tertiary-1 > .swatch-block {
+  background-color: var(--tertiary-1);
+}
+
+.swatch-tertiary-2 > .swatch-block {
+  background-color: var(--tertiary-2);
+}
+
+.swatch-tertiary-3 > .swatch-block {
+  background-color: var(--tertiary-3);
+}
+
+.swatch-tertiary-4 > .swatch-block {
+  background-color: var(--tertiary-4);
+}
+
+.swatch-tertiary-5 > .swatch-block {
+  background-color: var(--tertiary-5);
+}
+
+.swatch-tertiary-6 > .swatch-block {
+  background-color: var(--tertiary-6);
+}

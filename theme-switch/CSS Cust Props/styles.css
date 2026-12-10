@@ -1,0 +1,217 @@
+html {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: inherit;
+          box-sizing: inherit;
+}
+
+h1 {
+  cursor: pointer;
+}
+
+.swatch-panel::before,
+.swatch-panel::after {
+  width: 100%;
+  display: inline-block;
+}
+
+.swatch-panel::after {
+  font-weight: bold;
+}
+
+.-light-theme .swatch-primary-1 .swatch-panel::before {
+  content: '#005BEB';
+}
+
+.-light-theme .swatch-primary-1 .swatch-panel::after {
+  content: 'Evo Blue';
+}
+
+.-light-theme .swatch-primary-2 .swatch-panel::before {
+  content: '#003891';
+}
+
+.-light-theme .swatch-primary-2 .swatch-panel::after {
+  content: 'Smalt';
+}
+
+.-light-theme .swatch-secondary-red .swatch-panel::before {
+  content: '#D50000';
+}
+
+.-light-theme .swatch-secondary-red .swatch-panel::after {
+  content: 'Red';
+}
+
+.-light-theme .swatch-secondary-amber .swatch-panel::before {
+  content: '#F57F17';
+}
+
+.-light-theme .swatch-secondary-amber .swatch-panel::after {
+  content: 'Amber';
+}
+
+.-light-theme .swatch-secondary-yellow .swatch-panel::before {
+  content: '#FFD600';
+}
+
+.-light-theme .swatch-secondary-yellow .swatch-panel::after {
+  content: 'Yellow';
+}
+
+.-light-theme .swatch-secondary-green .swatch-panel::before {
+  content: '#57BE1F';
+}
+
+.-light-theme .swatch-secondary-green .swatch-panel::after {
+  content: 'Green';
+}
+
+.-light-theme .swatch-tertiary-1 .swatch-panel::before {
+  content: '#FFFFFF';
+}
+
+.-light-theme .swatch-tertiary-1 .swatch-panel::after {
+  content: 'White';
+}
+
+.-light-theme .swatch-tertiary-2 .swatch-panel::before {
+  content: '#F0F0F0';
+}
+
+.-light-theme .swatch-tertiary-2 .swatch-panel::after {
+  content: 'Gallery';
+}
+
+.-light-theme .swatch-tertiary-3 .swatch-panel::before {
+  content: '#D5D7E0';
+}
+
+.-light-theme .swatch-tertiary-3 .swatch-panel::after {
+  content: 'Link';
+}
+
+.-light-theme .swatch-tertiary-4 .swatch-panel::before {
+  content: '#818899';
+}
+
+.-light-theme .swatch-tertiary-4 .swatch-panel::after {
+  content: 'Regent Gray';
+}
+
+.-light-theme .swatch-tertiary-5 .swatch-panel::before {
+  content: '#3A4159';
+}
+
+.-light-theme .swatch-tertiary-5 .swatch-panel::after {
+  content: 'Oxford Blue';
+}
+
+.-light-theme .swatch-tertiary-6 .swatch-panel::before {
+  content: '#00A1A';
+}
+
+.-light-theme .swatch-tertiary-6 .swatch-panel::after {
+  content: 'Blue Charcoal';
+}
+
+.-dark-theme .swatch-primary-1 .swatch-panel::before {
+  content: '#20B0D4';
+}
+
+.-dark-theme .swatch-primary-1 .swatch-panel::after {
+  content: 'Evo Aqua';
+}
+
+.-dark-theme .swatch-primary-2 .swatch-panel::before {
+  content: '#21D3FF';
+}
+
+.-dark-theme .swatch-primary-2 .swatch-panel::after {
+  content: 'Cyan';
+}
+
+.-dark-theme .swatch-secondary-red .swatch-panel::before {
+  content: '#FF0000';
+}
+
+.-dark-theme .swatch-secondary-red .swatch-panel::after {
+  content: 'Red';
+}
+
+.-dark-theme .swatch-secondary-amber .swatch-panel::before {
+  content: '#FF9900';
+}
+
+.-dark-theme .swatch-secondary-amber .swatch-panel::after {
+  content: 'Amber';
+}
+
+.-dark-theme .swatch-secondary-yellow .swatch-panel::before {
+  content: '#FFFF00';
+}
+
+.-dark-theme .swatch-secondary-yellow .swatch-panel::after {
+  content: 'Yellow';
+}
+
+.-dark-theme .swatch-secondary-green .swatch-panel::before {
+  content: '#00FF00';
+}
+
+.-dark-theme .swatch-secondary-green .swatch-panel::after {
+  content: 'Green';
+}
+
+.-dark-theme .swatch-tertiary-1 .swatch-panel::before {
+  content: '#071A20';
+}
+
+.-dark-theme .swatch-tertiary-1 .swatch-panel::after {
+  content: 'Firefly';
+}
+
+.-dark-theme .swatch-tertiary-2 .swatch-panel::before {
+  content: '#132126';
+}
+
+.-dark-theme .swatch-tertiary-2 .swatch-panel::after {
+  content: 'Aztec';
+}
+
+.-dark-theme .swatch-tertiary-3 .swatch-panel::before {
+  content: '#1F2C33';
+}
+
+.-dark-theme .swatch-tertiary-3 .swatch-panel::after {
+  content: 'Black Pearl';
+}
+
+.-dark-theme .swatch-tertiary-4 .swatch-panel::before {
+  content: '#4A5C66';
+}
+
+.-dark-theme .swatch-tertiary-4 .swatch-panel::after {
+  content: 'River Bed';
+}
+
+.-dark-theme .swatch-tertiary-5 .swatch-panel::before {
+  content: '#829199';
+}
+
+.-dark-theme .swatch-tertiary-5 .swatch-panel::after {
+  content: 'Slate Gray';
+}
+
+.-dark-theme .swatch-tertiary-6 .swatch-panel::before {
+  content: '#FAFDFF';
+}
+
+.-dark-theme .swatch-tertiary-6 .swatch-panel::after {
+  content: 'Alice Blue';
+}

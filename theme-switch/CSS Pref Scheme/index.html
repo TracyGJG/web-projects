@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" class="-light-theme">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Theme-Switch</title>
+    <link rel="icon" href="../../favicon.ico" />
+    <link rel="stylesheet" href="colourScheme.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <main>
+      <button>
+        <h1 class="-colour-theme"></h1>
+      </button>
+
+      <h2>Primary Colours</h2>
+      <div class="swatch swatch-primary-1">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-primary-2">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+
+      <h2>Secondary Colours</h2>
+      <div class="swatch swatch-secondary-red">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-secondary-amber">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-secondary-yellow">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-secondary-green">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+
+      <h2>Tertiary Colours</h2>
+      <div class="swatch swatch-tertiary-1">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-tertiary-2">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-tertiary-3">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-tertiary-4">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-tertiary-5">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+      <div class="swatch swatch-tertiary-6">
+        <div class="swatch-block"></div>
+        <div class="swatch-panel"></div>
+      </div>
+    </main>
+
+    <script>
+      'use strict';
+
+      const themes = Object.freeze({
+        light: 'dark',
+        dark: 'system',
+        system: 'light',
+      });
+
+      let theme = 'light';
+
+      document.querySelector('h1').addEventListener('click', () => {
+        document.documentElement.classList.toggle(`-${theme}-theme`);
+        theme = themes[theme];
+        document.documentElement.classList.toggle(`-${theme}-theme`);
+      });
+    </script>
+  </body>
+</html>
