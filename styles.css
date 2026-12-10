@@ -172,3 +172,7 @@ section {
 .--dd {
   background-position-x: 55em;
 }
+
+.--svg {
+  background-position-x: 60em;
+}
